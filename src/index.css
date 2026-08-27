@@ -1,0 +1,105 @@
+:root {
+  --text: #475569;
+  --text-h: #0f172a;
+  --bg: #f8fafc;
+  --border: #dbe4ee;
+  --code-bg: #eef6ff;
+  --accent: #0891b2;
+  --accent-bg: #e0f7fa;
+  --accent-border: #67e8f9;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 17px/145% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #94a3b8;
+    --text-h: #f8fafc;
+    --bg: #111827;
+    --border: #334155;
+    --code-bg: #1e293b;
+    --accent: #22d3ee;
+    --accent-bg: #164e63;
+    --accent-border: #0891b2;
+  }
+}
+
+/* Body */
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+/* Main container */
+#root {
+  width: 1126px;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  text-align: center;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  box-sizing: border-box;
+}
+
+/* Headings */
+h1,
+h2 {
+  color: var(--text-h);
+  font-family: var(--sans);
+}
+
+h1 {
+  font-size: 52px;
+  margin: 32px 0;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+/* Paragraph */
+p {
+  margin: 0;
+}
+
+/* Code and counter */
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 6px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 14px;
+  padding: 5px 9px;
+  background: var(--code-bg);
+}
+
+.counter {
+  padding: 4px 8px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
